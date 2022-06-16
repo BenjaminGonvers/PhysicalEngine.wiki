@@ -7,6 +7,5 @@ This structure is used to represent 2D positions and vectors(like force vector a
 
 ***
 _x **Float** these represent the X position of the vector
-***
 _y **Float** these represent the y position of the vector
 ***
